@@ -38,5 +38,3 @@ poetry run javsp
 ```
 
 ---
-
-以上内容已转换为 Markdown 格式，您可以直接在支持 Markdown 的编辑器或文档中使用。
