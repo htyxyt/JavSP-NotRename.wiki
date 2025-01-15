@@ -1,1 +1,5 @@
-Welcome to the JavSP-NotRename wiki!
+修改了原项目，增加了一个选项config.yml->file->enable_restore。
+
+false-按程序设置的方式重命名，不恢复原始文件名；true-处理完文件后，再把原始文件名恢复。
+
+主要是解决有些人已经整理好自己格式的文件名了，不想再被程序修改的问题。
